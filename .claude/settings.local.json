@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/home/joao_feitoza/.local/bin/mise use *)",
+      "Bash(pacman -Ss '^erlang')",
+      "Bash(pacman -Ss elixir)",
+      "Bash(yay -Ss erlang26)",
+      "Bash(paru -Ss erlang26)",
+      "Bash(yay -Ss erlang)",
+      "Bash(yay -Ss elixir)",
+      "Bash(export KERL_CONFIGURE_OPTIONS=\"--without-odbc --without-wx --without-javac --without-jinterface --without-observer --without-debugger --without-et --without-megaco\")",
+      "Bash(export MISE_ERLANG_KERL_CONFIGURE_OPTIONS=\"$KERL_CONFIGURE_OPTIONS\")",
+      "Bash(/home/joao_feitoza/.local/bin/mise settings *)"
+    ]
+  }
+}
