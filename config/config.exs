@@ -1,6 +1,6 @@
 import Config
 
-config :elixir_api, ecto_repos [ElixirApi.Repo]
+config :elixir_api, ecto_repos: [ElixirApi.Repo]
 
 config :elixir_api, ElixirApi.Repo,
   username: "root",
