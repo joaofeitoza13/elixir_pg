@@ -24,7 +24,9 @@ defmodule ElixirApi.MixProject do
     [
       {:plug, "~> 1.16"},
       {:bandit, "~> 1.5"},
-      {:jason, "~> 1.4"}
+      {:jason, "~> 1.4"},
+      {:ecto_sql, "~> 3.12"},
+      {:myxql, "~> 0.7"}
     ]
   end
 end

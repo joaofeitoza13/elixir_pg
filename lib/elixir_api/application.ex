@@ -10,6 +10,7 @@ defmodule ElixirApi.Application do
     children = [
       # Starts a worker by calling: ElixirApi.Worker.start_link(arg)
       # {ElixirApi.Worker, arg}
+      ElixirApi.Repo,
       ElixirApi.Accounts.UserStore,
       {Bandit, plug: ElixirApi.Router, port: 4000}
     ]
